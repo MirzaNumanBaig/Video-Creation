@@ -1,6 +1,6 @@
 # Free video tools from the awesome list
 
-Source: `zhuyansen/awesome-claude-video-skills` (564 repos; kept as a reference, not a submodule). This page lists the ones whose own description says free / local / open-source / made in code, with no paid API, avatar, cloning or hosted service named, and a 'safe' grade on the list.
+Source: `zhuyansen/awesome-claude-video-skills` (570 repos; linked at `repos/awesome-claude-video-skills`). This page lists the ones whose own description says free / local / open-source / made in code, with no paid API, avatar, cloning or hosted service named, and a 'safe' grade on the list.
 
 **How to read it:** the matching is by keyword on each repo's description. I have **not run** the repos in the second table. Before installing any of them: clone to a scratch folder, scan for network and exec use, read the README for paid add-ons. Third-party code is untrusted.
 

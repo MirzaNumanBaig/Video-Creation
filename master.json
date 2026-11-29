@@ -575,12 +575,12 @@
       ]
     },
     "awesome-claude-video-skills": {
-      "path": null,
+      "path": "repos/awesome-claude-video-skills",
       "url": "https://github.com/zhuyansen/awesome-claude-video-skills",
       "visibility": "public",
       "status": "reference",
       "agent": null,
-      "summary": "Third-party curated list of 564 video-skill repos with its own end-to-end test (16 skills, all passed 4 checks). Catalogue only; ratings are the maintainer's. Not cloned. Notable: explainroo, onetake, remotion-dev/skills, stickman-video-director, claude-faceless-shorts-creator. Installed from it on 2026-11-27: explainroo, paper-reel, remotion-skills.",
+      "summary": "Third-party curated list of 564 video-skill repos with its own end-to-end test (16 skills, all passed 4 checks). Catalogue only; ratings are the maintainer's. Linked as a submodule (44 MB, mostly preview images); data/skills.json holds all 570 entries. Notable: explainroo, onetake, remotion-dev/skills, stickman-video-director, claude-faceless-shorts-creator. Installed from it on 2026-11-27: explainroo, paper-reel, remotion-skills. Catalogue of the free ones: docs/FREE-VIDEO-TOOLS.md.",
       "keywords": [
         "video skills catalogue",
         "find a skill"

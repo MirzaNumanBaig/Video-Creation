@@ -53,3 +53,6 @@
 [submodule "repos/subtle"]
 	path = repos/subtle
 	url = https://github.com/0xpratzyy/subtle.git
+[submodule "repos/awesome-claude-video-skills"]
+	path = repos/awesome-claude-video-skills
+	url = https://github.com/zhuyansen/awesome-claude-video-skills.git

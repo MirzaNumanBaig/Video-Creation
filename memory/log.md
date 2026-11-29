@@ -9,3 +9,4 @@ One line per action: `- <date> · <agent> · <what> · <result>`
 - 2026-11-27 · video-liaison · Vendored remotion-captioneer styles (14 styles, 23 presets, MIT) into reel-studio-kit/src/captioneer + StyledCaptions + CaptionGallery; demo variants Cap-TikTok/Cap-Bounce rendered, self-check clean, contact sheet viewed
 - 2026-11-27 · video-liaison · From awesome-claude-video-skills installed explainroo, paper-reel, remotion-skills as submodules + linked skills. explainroo verified end to end on Linux (voice 69s, check, render, verify passed). paper-reel installed but doctor shows whisper-cli/kokoro/model/fonts missing (macOS-oriented), not ported
 - 2026-11-27 · master · added subtle (39 caption styles, local) as submodule + skill link; doctor ok, 1 test render ok (59 s, no key) · pending: style sheet
+- 2026-11-29 · master · linked awesome-claude-video-skills as submodule (f60a4a0, 570 entries, 44 MB) · catalogue only, nothing to run
