@@ -738,6 +738,245 @@
         "srt",
         "word by word"
       ]
+    },
+    "reelmimic": {
+      "path": "repos/reelmimic",
+      "url": "https://github.com/edenfunf/reelmimic",
+      "visibility": "public",
+      "status": "active",
+      "agent": "video-liaison",
+      "summary": "Style cloning for 2D animation (36 skills): video-clone takes a reference video + one sentence; style makers anime-cel, crayon-storybook, painted-animation, paper-cutout, pixel-art, whiteboard; workflow skills for explainers, music videos, captions. HyperFrames/p5.js/ffmpeg, local. media-use may call paid TTS/music/image models: do not use those.",
+      "keywords": [
+        "reference video",
+        "clone style",
+        "similar video",
+        "pixel art",
+        "paper cutout",
+        "whiteboard",
+        "anime",
+        "storybook",
+        "explainer"
+      ]
+    },
+    "claude-animation-skills": {
+      "path": "repos/claude-animation-skills",
+      "url": "https://github.com/artemnovitckii/claude-animation-skills",
+      "visibility": "public",
+      "status": "active",
+      "agent": "video-liaison",
+      "summary": "11 code-made animation skills for Reels, no footage: minecraft voxel, low-poly, 3D cartoon what-if (zach-d-films), stick-figure, kurzgesagt, breakdown, map-route, graph, dan-koe, minimalistic-graphics. three.js. stick-figure has an ElevenLabs path: do not use, use local voice.",
+      "keywords": [
+        "voxel",
+        "minecraft",
+        "low poly",
+        "3d cartoon",
+        "stick figure",
+        "what if",
+        "animation"
+      ]
+    },
+    "papercut-explainer": {
+      "path": "repos/papercut-explainer",
+      "url": "https://github.com/0xS4N4TG/papercut-explainer",
+      "visibility": "public",
+      "status": "active",
+      "agent": "video-liaison",
+      "summary": "9-skill cut-paper vertical explainer pipeline: strategy, script, hook, storyboard, voice (local Qwen3-TTS option), build, QA, setup. Remotion library.",
+      "keywords": [
+        "papercut",
+        "cut paper",
+        "explainer reel",
+        "hook",
+        "storyboard"
+      ]
+    },
+    "what-if-animation": {
+      "path": "repos/what-if-animation",
+      "url": "https://github.com/kelano86/what-if-animation",
+      "visibility": "public",
+      "status": "active",
+      "agent": "video-liaison",
+      "summary": "One topic line to a 'What If' stick-figure episode on a seven-beat formula. Default voice is ElevenLabs (paid): use the local voice only.",
+      "keywords": [
+        "what if",
+        "story",
+        "stick figure",
+        "episode"
+      ]
+    },
+    "claude-animation-skill": {
+      "path": "repos/claude-animation-skill",
+      "url": "https://github.com/buildwithhanif/claude-animation-skill",
+      "visibility": "public",
+      "status": "active",
+      "agent": "video-liaison",
+      "summary": "Hand-drawn 2D animation in JavaScript (storybook, brush-ink, watercolour), node canvas + ffmpeg, synthesised sound.",
+      "keywords": [
+        "hand drawn",
+        "storybook",
+        "watercolour",
+        "2d animation"
+      ]
+    },
+    "story-to-handdrawn-video": {
+      "path": "repos/story-to-handdrawn-video",
+      "url": "https://github.com/gnipbao/story-to-handdrawn-video",
+      "visibility": "public",
+      "status": "active",
+      "agent": "video-liaison",
+      "summary": "Story text or ordered images to a silent hand-drawn Remotion video: 327 built-in assets (297 style recipes, 30 palettes), reference-image style analysis. Output is silent; add our voice. Repo is large (about 676 MB).",
+      "keywords": [
+        "story",
+        "hand drawn",
+        "diary comic",
+        "silent video"
+      ]
+    },
+    "huashu-art-motion": {
+      "path": "repos/huashu-art-motion",
+      "url": "https://github.com/alchaincyf/huashu-art-motion",
+      "visibility": "public",
+      "status": "active",
+      "agent": "video-liaison",
+      "summary": "Art animation skill (Chinese): 36 styles, 16 research recipes, 9 explainer grammars. Voice cloning option: do not use.",
+      "keywords": [
+        "art animation",
+        "styles",
+        "explainer grammar"
+      ]
+    },
+    "heditor": {
+      "path": "repos/heditor",
+      "url": "https://github.com/pycodebr/heditor",
+      "visibility": "public",
+      "status": "active",
+      "agent": "video-liaison",
+      "summary": "Edits talking-head, class, live or podcast video into vertical Reels or long video: pauses, chapters, captions, lower thirds. Has optional HeyGen (paid) and Google Colab hooks: never use them.",
+      "keywords": [
+        "talking head",
+        "edit",
+        "podcast",
+        "chapters",
+        "lower third"
+      ]
+    },
+    "viralforge": {
+      "path": "repos/viralforge",
+      "url": "https://github.com/fendouai/ViralForge",
+      "visibility": "public",
+      "status": "active",
+      "agent": "video-liaison",
+      "summary": "Deconstructs a viral short into a DNA report, replicates structure, makes 10 variants. .env.example lists paid keys: leave unset.",
+      "keywords": [
+        "viral",
+        "dna report",
+        "replicate",
+        "variants"
+      ]
+    },
+    "claude-animation-base": {
+      "path": "repos/claude-animation-base",
+      "url": "https://github.com/JohnHeibel/ClaudeAnimationBase",
+      "visibility": "public",
+      "status": "reference",
+      "agent": "video-liaison",
+      "summary": "Starter kit: p5.js + p5.brush character animation, Clawd with 31 emotions. No skill file; painted-animation (reelmimic) packages the approach.",
+      "keywords": [
+        "p5",
+        "painted",
+        "character emotions"
+      ]
+    },
+    "lemo-animi": {
+      "path": "repos/lemo-animi",
+      "url": "https://github.com/lemomo-ai/lemo-animi",
+      "visibility": "public",
+      "status": "reference",
+      "agent": "video-liaison",
+      "summary": "Stop-motion shorts in 8 material styles. NOT linked: puppets are drawn by an image model, paid status unverified.",
+      "keywords": [
+        "stop motion",
+        "puppet"
+      ]
+    },
+    "riso-windowseat": {
+      "path": "repos/riso-windowseat",
+      "url": "https://github.com/sevenevesai/riso-windowseat",
+      "visibility": "public",
+      "status": "active",
+      "agent": "video-liaison",
+      "summary": "Procedural risograph films, stills and scores (riso-film, riso-still, riso-score) as Canvas 2D HTML + MP4.",
+      "keywords": [
+        "risograph",
+        "riso",
+        "film",
+        "poster"
+      ]
+    },
+    "opus-video-skills": {
+      "path": "repos/opus-video-skills",
+      "url": "https://github.com/tuzhechen2005/opus-video-skills",
+      "visibility": "public",
+      "status": "active",
+      "agent": "video-liaison",
+      "summary": "kinetic-reel: kinetic-typography reels with three.js and a synthesised score. (painted-animation duplicate not linked.)",
+      "keywords": [
+        "kinetic typography",
+        "showreel",
+        "motion design"
+      ]
+    },
+    "faceless-shorts-creator": {
+      "path": "repos/faceless-shorts-creator",
+      "url": "https://github.com/hassancs91/claude-faceless-shorts-creator",
+      "visibility": "public",
+      "status": "reference",
+      "agent": "video-liaison",
+      "summary": "Faceless Shorts factory (make-short, make-ai-short, make-vox, suggest-sfx). NOT linked: ElevenLabs voice and fal/Seedance generation are paid. Read-only reference.",
+      "keywords": [
+        "faceless shorts",
+        "vox style",
+        "sfx"
+      ]
+    },
+    "purffle-shorts": {
+      "path": "repos/purffle-shorts",
+      "url": "https://github.com/Chamanrajragu/purffle-shorts",
+      "visibility": "public",
+      "status": "reference",
+      "agent": "video-liaison",
+      "summary": "Free open-source Python Shorts generator (a program, not a skill pack). Can use Ollama locally; other LLM keys are optional and not used.",
+      "keywords": [
+        "shorts generator",
+        "python",
+        "ollama"
+      ]
+    },
+    "lemo-opuscar": {
+      "path": "repos/lemo-opuscar",
+      "url": "https://github.com/lemomo-ai/lemo-opuscar",
+      "visibility": "public",
+      "status": "pinned",
+      "agent": "video-liaison",
+      "summary": "99 code-made film styles (oil, watercolour, ukiyo-e, teardown). Pinned only, NOT downloaded (about 4,000 files). Run: master.py sync lemo-opuscar",
+      "keywords": [
+        "film styles",
+        "oil painting",
+        "ukiyo-e"
+      ]
+    },
+    "stickman-video-director": {
+      "path": "repos/stickman-video-director",
+      "url": "https://github.com/kaomei/stickman-video-director",
+      "visibility": "public",
+      "status": "pinned",
+      "agent": "video-liaison",
+      "summary": "Stickman explainers/shorts in many styles (Model Engine may be paid; Code Engine local). Pinned only, NOT downloaded (very large). Run: master.py sync stickman-video-director",
+      "keywords": [
+        "stickman",
+        "stick figure",
+        "faceless youtube"
+      ]
     }
   },
   "flows": [
@@ -830,5 +1069,8 @@
     "release-gate": "Checks every outward-facing change before it ships.",
     "repo-scout": "Read-only repository explorer.",
     "social-liaison": "Operates instagram-agent-skill and youtube-agent-skill."
-  }
+  },
+  "rules": [
+    "No paid services in any video skill: never set or use ELEVENLABS, FAL, Seedance, HeyGen, Suno, OpenAI or other keyed models. Voice comes from the local Piper/Kokoro voices (or the owner's own voiceover skills). If a skill defaults to a paid path, switch it to the local path or stop and tell the owner."
+  ]
 }

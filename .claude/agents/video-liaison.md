@@ -31,3 +31,19 @@ Build on the documented API, not its DB. State plainly if videos or clips are se
 
 ## Handoffs
 Scripts/hooks come from social-liaison. Finished videos return to social-liaison for caption/hashtags. Posting is always the owner's action.
+
+## Story and animation engines (installed 2026-11-29, from the awesome list)
+Hard rule, no exceptions: **no paid services.** Never set or use ElevenLabs, fal/Seedance, HeyGen, Suno, OpenAI or any keyed model. Voice = local Piper/Kokoro (or the owner's own voiceover skills). If a skill defaults to a paid path, switch to the local one or stop and tell the owner. Never use heditor's HeyGen or Google Colab hooks, reelmimic's `media-use` cloud models, or `stick-figure`/`what-if-animation`'s ElevenLabs voice.
+
+| Need | Use |
+|---|---|
+| "Make a video like this reference" | `video-clone` (reelmimic), which routes to pixel-art, paper-cutout, whiteboard, painted-animation, crayon-storybook, anime-cel |
+| 3D / voxel / low-poly look | claude-animation-skills: minecraft, low-poly, zach-d-films, stick-figure |
+| Story with a rule and a twist | what-if-animation (seven-beat formula, local voice only) |
+| Cut-paper explainer with strategy, script, hook, QA | papercut-* (9 skills) |
+| Hand-drawn story from text | story-to-handdrawn-video (silent output, add our voice), claude-animation |
+| Tear down a viral short | viralforge, then ig-viral |
+| Captions | subtle (39 styles), embedded-captions |
+| Edit talking-head footage | heditor (no HeyGen/Colab), talking-head-recut |
+Pinned, not downloaded (large): lemo-opuscar, stickman-video-director (`master.py sync <name>`). Not linked (paid by design): faceless-shorts-creator, lemo-animi.
+Every skill above is **unproven here until a test render passes**; say so when you report.

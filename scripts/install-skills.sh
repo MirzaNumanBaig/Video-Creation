@@ -16,5 +16,21 @@ link paper-reel ../../repos/paper-reel
 link explainroo ../../repos/explainroo/skills/explainroo
 link remotion-best-practices ../../repos/remotion-skills/skills/remotion-best-practices
 link subtle ../../repos/subtle
+# Story / animation skills from the awesome list. Linked only when they need no paid service.
+# NOT linked on purpose (paid by design): faceless-shorts-creator (ElevenLabs, fal/Seedance), lemo-animi (image model, unverified).
+# Pinned but not downloaded (very large): lemo-opuscar, stickman-video-director.
+for s in video-clone pixel-art paper-cutout whiteboard painted-animation crayon-storybook anime-cel faceless-explainer embedded-captions talking-head-recut motion-graphics music-to-video; do
+  [ -d repos/reelmimic/.claude/skills/$s ] && link $s ../../repos/reelmimic/.claude/skills/$s
+done
+for d in repos/claude-animation-skills/skills/*/; do b=$(basename "$d"); [ -f "$d/SKILL.md" ] && link "$b" "../../$d"; done
+for d in repos/papercut-explainer/skills/papercut-*/; do b=$(basename "$d"); [ -f "$d/SKILL.md" ] && link "$b" "../../$d"; done
+for d in repos/riso-windowseat/.claude/skills/riso-*/; do b=$(basename "$d"); [ -f "$d/SKILL.md" ] && link "$b" "../../$d"; done
+link what-if-animation ../../repos/what-if-animation
+link huashu-art-motion ../../repos/huashu-art-motion
+link claude-animation ../../repos/claude-animation-skill/plugins/claude-animation/skills/claude-animation
+link story-to-handdrawn-video ../../repos/story-to-handdrawn-video/skill-package/story-to-handdrawn-video
+link heditor ../../repos/heditor/skills/heditor
+link viralforge ../../repos/viralforge/skills/viralforge
+link kinetic-reel ../../repos/opus-video-skills/skills/kinetic-reel
 find .claude/skills -name __pycache__ -prune -exec rm -rf {} +
 ls .claude/skills | tr '\n' ' '; echo

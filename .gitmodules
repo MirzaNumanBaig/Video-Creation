@@ -56,3 +56,54 @@
 [submodule "repos/awesome-claude-video-skills"]
 	path = repos/awesome-claude-video-skills
 	url = https://github.com/zhuyansen/awesome-claude-video-skills.git
+[submodule "repos/reelmimic"]
+	path = repos/reelmimic
+	url = https://github.com/edenfunf/reelmimic.git
+[submodule "repos/claude-animation-skills"]
+	path = repos/claude-animation-skills
+	url = https://github.com/artemnovitckii/claude-animation-skills.git
+[submodule "repos/papercut-explainer"]
+	path = repos/papercut-explainer
+	url = https://github.com/0xS4N4TG/papercut-explainer.git
+[submodule "repos/what-if-animation"]
+	path = repos/what-if-animation
+	url = https://github.com/kelano86/what-if-animation.git
+[submodule "repos/claude-animation-skill"]
+	path = repos/claude-animation-skill
+	url = https://github.com/buildwithhanif/claude-animation-skill.git
+[submodule "repos/story-to-handdrawn-video"]
+	path = repos/story-to-handdrawn-video
+	url = https://github.com/gnipbao/story-to-handdrawn-video.git
+[submodule "repos/huashu-art-motion"]
+	path = repos/huashu-art-motion
+	url = https://github.com/alchaincyf/huashu-art-motion.git
+[submodule "repos/heditor"]
+	path = repos/heditor
+	url = https://github.com/pycodebr/heditor.git
+[submodule "repos/viralforge"]
+	path = repos/viralforge
+	url = https://github.com/fendouai/ViralForge.git
+[submodule "repos/claude-animation-base"]
+	path = repos/claude-animation-base
+	url = https://github.com/JohnHeibel/ClaudeAnimationBase.git
+[submodule "repos/lemo-animi"]
+	path = repos/lemo-animi
+	url = https://github.com/lemomo-ai/lemo-animi.git
+[submodule "repos/riso-windowseat"]
+	path = repos/riso-windowseat
+	url = https://github.com/sevenevesai/riso-windowseat.git
+[submodule "repos/opus-video-skills"]
+	path = repos/opus-video-skills
+	url = https://github.com/tuzhechen2005/opus-video-skills.git
+[submodule "repos/faceless-shorts-creator"]
+	path = repos/faceless-shorts-creator
+	url = https://github.com/hassancs91/claude-faceless-shorts-creator.git
+[submodule "repos/purffle-shorts"]
+	path = repos/purffle-shorts
+	url = https://github.com/Chamanrajragu/purffle-shorts.git
+[submodule "repos/lemo-opuscar"]
+	path = repos/lemo-opuscar
+	url = https://github.com/lemomo-ai/lemo-opuscar.git
+[submodule "repos/stickman-video-director"]
+	path = repos/stickman-video-director
+	url = https://github.com/kaomei/stickman-video-director.git
