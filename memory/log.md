@@ -14,3 +14,4 @@ One line per action: `- <date> · <agent> · <what> · <result>`
 - 2026-11-29 · master · installed 15 repos from the awesome list as submodules (2 more pinned, not downloaded), linked 70 skills total, scanned: nothing malicious, paid paths blocked by rule · no test renders yet
 - 2026-11-29 · video-liaison · ran claude-animation-skills/minecraft end to end (4 s clip, 3m40s render, software WebGL) · needed hyperframes installed with --ignore-scripts (onnxruntime download blocked); fix saved in scripts/hf-shim
 - 2026-11-29 · video-liaison · rendered 7 claude-animation-skills clips from the hush story (minecraft, low-poly, graph, dan-koe, minimalistic-graphics, map-route, breakdown), all pass, silent 4 s clips · files in scratchpad, not in repo; kurzgesagt skipped (fixed planet scene)
+- 2026-11-29 · video-liaison · pixel-art hush story rendered (22.7 s, voice, 1920x1080) + demos of pixel-art, paper-cutout run; sources in stories/hush

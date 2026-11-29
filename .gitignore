@@ -6,3 +6,4 @@ __pycache__/
 out/
 .claude/skills/**/__pycache__/
 tools/.hf/
+outputs/
