@@ -12,3 +12,4 @@ One line per action: `- <date> · <agent> · <what> · <result>`
 - 2026-11-29 · master · linked awesome-claude-video-skills as submodule (f60a4a0, 570 entries, 44 MB) · catalogue only, nothing to run
 - 2026-11-29 · master · wrote docs/VIDEO-SKILLS-GUIDE.md (67 skill files from 15 repos, from SKILL.md text, none run) and docs/AWESOME-ALL-570.md · nothing installed
 - 2026-11-29 · master · installed 15 repos from the awesome list as submodules (2 more pinned, not downloaded), linked 70 skills total, scanned: nothing malicious, paid paths blocked by rule · no test renders yet
+- 2026-11-29 · video-liaison · ran claude-animation-skills/minecraft end to end (4 s clip, 3m40s render, software WebGL) · needed hyperframes installed with --ignore-scripts (onnxruntime download blocked); fix saved in scripts/hf-shim

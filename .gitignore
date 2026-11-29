@@ -5,3 +5,4 @@ __pycache__/
 .venv/
 out/
 .claude/skills/**/__pycache__/
+tools/.hf/
